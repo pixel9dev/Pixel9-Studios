@@ -8,11 +8,19 @@
 
 *Not a software repository — a filmmaking manifesto and executive evaluation brief powered by passion, Unreal Virtual Studio, Blender, NVIDIA GPUs, and performance capture.*
 
-[Official Studio Home (pixel9.in/studios)](https://www.pixel9.in/studios) · [LinkedIn (Pixel9 Studios)](https://www.linkedin.com/company/pixel9studios) · [Franchise Rights Notice (10+ Film Slate)](https://lnkd.in/p/efqqKVKV) · [Shiva eBook by Mahesh Udimudi](https://www.amazon.com/dp/B082QPJ8ZS) · [Contact: studios@pixel9.in](mailto:studios@pixel9.in) · [X (@Pixel9Studios)](https://x.com/Pixel9Studios)
+[Official Studio Home (pixel9.in/studios)](https://www.pixel9.in/studios) · [Infinity War Teaser (YouTube)](https://www.youtube.com/watch?v=TqqUsh57GdA) · [LinkedIn (Pixel9 Studios)](https://www.linkedin.com/company/pixel9studios) · [Franchise Rights Notice (10+ Film Slate)](https://lnkd.in/p/efqqKVKV) · [Shiva eBook by Mahesh Udimudi](https://www.amazon.com/dp/B082QPJ8ZS) · [Contact: studios@pixel9.in](mailto:studios@pixel9.in) · [X (@Pixel9Studios)](https://x.com/Pixel9Studios)
 
 ---
 
 **Target Creative & Technology Alliances:** `NVIDIA` · `Major Film Studios & Production Houses` · `Strategic Investors`
+
+<br>
+
+<a href="https://www.youtube.com/watch?v=TqqUsh57GdA">
+  <img src="https://i.ytimg.com/vi/TqqUsh57GdA/maxresdefault.jpg" alt="Infinity War Teaser | Pixel9 Studios" width="760">
+</a>
+
+**Featured Glimpse:** [Infinity War Teaser | Pixel9 Studios](https://www.youtube.com/watch?v=TqqUsh57GdA) · [YouTube Channel (@pixel9)](https://www.youtube.com/@pixel9)
 
 </div>
 
@@ -173,7 +181,7 @@ This document is an **evaluation** as much as a pitch. Below is an unvarnished l
 
 | Evaluation Area | Verified Today | Gap / What Is Required Next |
 | :--- | :--- | :--- |
-| **Founder Drive & Story Roots** | Relentless filmmaking passion; published Kindle IP ([*Shiva*](https://www.amazon.com/dp/B082QPJ8ZS)); active studio presence ([pixel9.in/studios](https://www.pixel9.in/studios)); **Universe Bible, Slate Roadmap & Part 1 Lookbook ready for NDA presentation**. | Expanding full writers' room & storyboard teams once Part 1 production deal closes. |
+| **Founder Drive & Story Roots** | Relentless filmmaking passion; published Kindle IP ([*Shiva*](https://www.amazon.com/dp/B082QPJ8ZS)); public glimpse released ([*Infinity War Teaser*](https://www.youtube.com/watch?v=TqqUsh57GdA)); active studio presence ([pixel9.in/studios](https://www.pixel9.in/studios)); **Universe Bible, Slate Roadmap & Part 1 Lookbook ready for NDA presentation**. | Expanding full writers' room & storyboard teams once Part 1 production deal closes. |
 | **Commercial Slate & Licensing** | Clear **10+ Feature Film** deal structure open (**₹18 Crore** Making Rights License; **100% Creator IP retention**) built for multi-language theatrical & OTT syndication. | Securing a lead studio, production house, or strategic investor partner to license and mount Part 1. |
 | **Shipped Technical Discipline** | Proven ability to build and ship real software & filmmaker tools (including **CineFlow Studio**). | Bridging software engineering directly into production-hardened Blender -> Unreal daily pipelines. |
 | **Virtual Studio & Lookdev** | Clear architecture uniting **Blender**, **Unreal Virtual Studio**, and **NVIDIA GPUs**. | Enterprise GPU workstations/render nodes and senior lookdev/lighting specialists for final-pixel tests. |
@@ -221,7 +229,7 @@ FADE OUT.
 
 ### Connect & Evaluate Pixel9 Studios
 
-🌐 **Studio:** [www.pixel9.in/studios](https://www.pixel9.in/studios) &nbsp;|&nbsp; 🎬 **Rights Open:** [10+ Film Deal Notice](https://lnkd.in/p/efqqKVKV) &nbsp;|&nbsp; 💼 **LinkedIn:** [Pixel9 Studios](https://www.linkedin.com/company/pixel9studios) &nbsp;|&nbsp; 📖 **Book IP:** [Shiva eBook on Amazon](https://www.amazon.com/dp/B082QPJ8ZS) &nbsp;|&nbsp; ✉️ **Email:** [studios@pixel9.in](mailto:studios@pixel9.in) &nbsp;|&nbsp; 𝕏 **Social:** [@Pixel9Studios](https://x.com/Pixel9Studios)
+🌐 **Studio:** [www.pixel9.in/studios](https://www.pixel9.in/studios) &nbsp;|&nbsp; ▶️ **Teaser:** [Infinity War Teaser](https://www.youtube.com/watch?v=TqqUsh57GdA) &nbsp;|&nbsp; 🎬 **Rights Open:** [10+ Film Deal Notice](https://lnkd.in/p/efqqKVKV) &nbsp;|&nbsp; 💼 **LinkedIn:** [Pixel9 Studios](https://www.linkedin.com/company/pixel9studios) &nbsp;|&nbsp; 📖 **Book IP:** [Shiva eBook on Amazon](https://www.amazon.com/dp/B082QPJ8ZS) &nbsp;|&nbsp; ✉️ **Email:** [studios@pixel9.in](mailto:studios@pixel9.in) &nbsp;|&nbsp; 𝕏 **Social:** [@Pixel9Studios](https://x.com/Pixel9Studios)
 
 *Built with passion for cinema by Pixel9 Studios.*
 
