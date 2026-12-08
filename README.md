@@ -6,7 +6,7 @@
 
 **A Creative Pitch, Original IP Slate & Studio Evaluation Dossier**
 
-*Not a software repository — a filmmaking manifesto and executive evaluation brief powered by passion, Unreal Virtual Studio, Blender, NVIDIA GPUs, performance capture, and **Pixel9 AI**.*
+*Not a software repository — a filmmaking manifesto and executive evaluation brief powered by passion, Unreal Virtual Studio, Blender, NVIDIA GPUs, and performance capture.*
 
 [Official Studio Home (pixel9.in/studios)](https://www.pixel9.in/studios) · [LinkedIn (Pixel9 Studios)](https://www.linkedin.com/company/pixel9studios) · [Franchise Rights Notice (10+ Film Slate)](https://lnkd.in/p/efqqKVKV) · [Shiva eBook by Mahesh Udimudi](https://www.amazon.com/dp/B082QPJ8ZS) · [Contact: studios@pixel9.in](mailto:studios@pixel9.in) · [X (@Pixel9Studios)](https://x.com/Pixel9Studios)
 
@@ -21,12 +21,12 @@ FADE IN:
 
 EXT. THE NEXT ERA OF CINEMA - DAY
 
-Where scribbled notebooks became software, AI filmmaking tools,
+Where scribbled notebooks became software, filmmaking tools,
 and original mythology waiting for the biggest screen on Earth.
 
 No sprawling physical backlots. No multi-year offline render walls.
 Just pure cinema instinct, real-time virtual stages, photoreal digital humans,
-published story roots, and in-house AI built to turn imagination into frame.
+and published story roots built to turn imagination into frame.
 
 TITLE CARD: PIXEL9 STUDIOS
 ```
@@ -35,12 +35,12 @@ TITLE CARD: PIXEL9 STUDIOS
 
 ## 01 / Studio Thesis — Why Pixel9 Studios Exists
 
-**Pixel9 Studios** ([www.pixel9.in/studios](https://www.pixel9.in/studios)) was built from a single obsession: telling monumental, emotionally unforgettable stories on the big screen. Originating from a tight-knit team of builders and storytellers in India — who already build software, gaming utilities, AI filmmaking tools like **CineFlow Studio**, and our own **Pixel9 AI** — we are bridging engineering discipline with raw cinematic ambition.
+**Pixel9 Studios** ([www.pixel9.in/studios](https://www.pixel9.in/studios)) was built from a single obsession: telling monumental, emotionally unforgettable stories on the big screen. Originating from a tight-knit team of builders and storytellers in India — who already build software, gaming utilities, and filmmaking tools like **CineFlow Studio** — we are bridging engineering discipline with raw cinematic ambition.
 
-Traditional blockbuster filmmaking separates **storytellers** from **world-scale visual execution** behind nine-figure overhead and multi-year delays. Our thesis is simple: unite **NVIDIA GPU compute**, **Unreal Engine Virtual Studio**, **Blender**, **performance capture**, and **Pixel9 AI** so an agile studio can craft global theatrical spectacles from scratch.
+Traditional blockbuster filmmaking separates **storytellers** from **world-scale visual execution** behind nine-figure overhead and multi-year delays. Our thesis is simple: unite **NVIDIA GPU compute**, **Unreal Engine Virtual Studio**, **Blender**, and **performance capture** so an agile studio can craft global theatrical spectacles from scratch.
 
 > **Why this document exists:**
-> 1. **The Pitch** — Presenting our filmmaking philosophy, proprietary AI foundation, original story slate (including published IP), and strategic fit for **NVIDIA**, major film studios, production houses, and strategic investors.
+> 1. **The Pitch** — Presenting our filmmaking philosophy, real-time production stack, original story slate (including published IP), and strategic fit for **NVIDIA**, major film studios, production houses, and strategic investors.
 > 2. **The Evaluation** — Offering partners and technical scouts an unfiltered look at what Pixel9 Studios already has today, where key production gaps remain, and a concrete proof-first roadmap to validate every claim on screen.
 
 ---
@@ -61,29 +61,26 @@ Performance capture proved that actors can inhabit completely digital beings wit
 
 ---
 
-## 03 / The Engine Room — Production Stack & Pixel9 AI
+## 03 / The Engine Room — Production Stack
 
-Pixel9 Studios combines industry-standard creative engines, GPU acceleration, and tools built in-house:
+Pixel9 Studios combines industry-standard creative engines, GPU acceleration, and filmmaker-built tools:
 
 | Layer | Technology | Role in Pixel9 Studios |
 | :--- | :--- | :--- |
-| **Compute & Rendering** | **NVIDIA GPUs** | Real-time ray/path tracing, high-density environment playback, physics/cloth/groom simulation, and AI training & inference workloads. |
+| **Compute & Rendering** | **NVIDIA GPUs** | Real-time ray/path tracing, neural rendering, high-density environment playback, and physics/cloth/groom simulation. |
 | **Virtual Soundstage** | **Unreal Engine (Virtual Studio)** | Real-time stage assembly, large-scale world rendering, live mocap streaming, virtual camera directing, and final-pixel workflows. |
 | **Asset Craft & Lookdev** | **Blender** | Character and creature sculpting, anatomical modeling, hard-surface props, rigging, hair/grooming, and rapid open-pipeline iteration into Unreal. |
-| **In-House Studio AI** | **Pixel9 AI *(Created In-House)*** | Our proprietary AI initiative built alongside the studio to accelerate concept development, pre-visualization, and creative production workflows. |
-| **Field Filmmaking Roots** | **CineFlow Studio** | Our existing Android AI director's viewfinder and shot-planning toolkit — proof that our team ships real filmmaking software, not just slide decks. |
+| **Field Filmmaking Roots** | **CineFlow Studio** | Our existing Android director's viewfinder and shot-planning toolkit — proof that our team ships real filmmaking software, not just slide decks. |
 
 ### Concept-to-Screen Pipeline
 
 ```mermaid
 flowchart LR
     STORY["Original IP, Lore & Screenplay"] --> BLENDER["Blender (Sculpt, Rig & Lookdev)"]
-    PIXEL9AI["Pixel9 AI (In-House AI & Pre-Vis)"] --> STORY
-    PIXEL9AI --> UNREAL
     MOCAP["Performance Capture (Body & Facial Mocap)"] --> HUMAN["Photoreal Digital Human Pipeline"]
     BLENDER --> UNREAL["Unreal Virtual Studio (Real-Time Stage)"]
     HUMAN --> UNREAL
-    NVIDIA["NVIDIA GPU Compute (Ray Tracing & AI)"] --> UNREAL
+    NVIDIA["NVIDIA GPU Compute (Ray Tracing & Simulation)"] --> UNREAL
     UNREAL --> MASTER["Theatrical Master & Franchise Equity"]
 ```
 
@@ -154,9 +151,9 @@ Pixel9 Studios is building interconnected theatrical worlds anchored in original
 
 We are purposefully seeking technology, production, and distribution alliances that match the intersection of real-time graphics, universe-building, and performance-capture cinema we are pursuing:
 
-### For NVIDIA — *Real-Time Cinema & AI Lighthouse Partner*
-- **Why Pixel9 Studios:** We are architecting an entire studio pipeline around **NVIDIA GPUs** — uniting **Unreal Engine Virtual Studio**, **Blender**, **photoreal digital humans**, and our in-house **Pixel9 AI**.
-- **What We Offer:** An ambitious, hungry studio ready to push real-time path tracing, neural rendering, and AI-assisted virtual production to prove what agile filmmakers can deliver on NVIDIA architecture.
+### For NVIDIA — *Real-Time Cinema & Virtual Production Lighthouse Partner*
+- **Why Pixel9 Studios:** We are architecting an entire studio pipeline around **NVIDIA GPUs** — uniting **Unreal Engine Virtual Studio**, **Blender**, and **photoreal digital humans**.
+- **What We Offer:** An ambitious, hungry studio ready to push real-time path tracing, neural rendering, and virtual production workflows to prove what agile filmmakers can deliver on NVIDIA architecture.
 
 ### For Global Film Studios & Franchise Distributors — *Virtual Environments, Myth & Universe Scale*
 - **Why Pixel9 Studios:** Our creative focus aligns naturally with large-scale virtual world filmmaking, interconnected multi-hero universe storytelling (**Mahesh Cinematic Universe**), and global mythological spectacle (**Mahabharatha**).
@@ -178,7 +175,7 @@ This document is an **evaluation** as much as a pitch. Below is an unvarnished l
 | :--- | :--- | :--- |
 | **Founder Drive & Story Roots** | Relentless filmmaking passion; published Kindle IP ([*Shiva*](https://www.amazon.com/dp/B082QPJ8ZS)); active studio presence ([pixel9.in/studios](https://www.pixel9.in/studios)); **Universe Bible, Slate Roadmap & Part 1 Lookbook ready for NDA presentation**. | Expanding full writers' room & storyboard teams once Part 1 production deal closes. |
 | **Commercial Slate & Licensing** | Clear **10+ Feature Film** deal structure open (**₹18 Crore** Making Rights License; **100% Creator IP retention**) built for multi-language theatrical & OTT syndication. | Securing a lead studio, production house, or strategic investor partner to license and mount Part 1. |
-| **Shipped Technical Discipline** | Proven ability to build and ship real software & AI creator tools (including **Pixel9 AI** and **CineFlow Studio**). | Bridging software/AI R&D directly into production-hardened Blender -> Unreal daily pipelines. |
+| **Shipped Technical Discipline** | Proven ability to build and ship real software & filmmaker tools (including **CineFlow Studio**). | Bridging software engineering directly into production-hardened Blender -> Unreal daily pipelines. |
 | **Virtual Studio & Lookdev** | Clear architecture uniting **Blender**, **Unreal Virtual Studio**, and **NVIDIA GPUs**. | Enterprise GPU workstations/render nodes and senior lookdev/lighting specialists for final-pixel tests. |
 | **Digital Human Mocap** | Clear thesis targeting **photoreal real humans** via body + facial performance capture. | Access to high-density optical/facial mocap stage hardware and 4D skin/groom calibration tests. |
 
@@ -202,7 +199,7 @@ Instead of asking partners for blind faith, we propose an empirical, milestone-g
 | :--- | :--- |
 | **Digital Human Realism** | Natural eye moisture/saccades, skin subsurface scattering, micro-expressions, and believable facial rigging in theatrical close-ups. |
 | **Virtual World Tactility** | Foliage density, volumetric light, physics interaction, and camera weight inside Unreal Virtual Studio that feels physically captured. |
-| **AI + Pipeline Leverage** | Measurable acceleration from concept to real-time Unreal blockout using **Pixel9 AI**, **Blender**, and **NVIDIA** acceleration. |
+| **Pipeline Velocity** | Measurable acceleration from concept to real-time Unreal blockout using **Blender**, **Unreal Virtual Studio**, and **NVIDIA** acceleration. |
 | **Cinematic Soul** | Technology remaining invisible so audience emotion, myth, and story tension command every frame. |
 
 ---
@@ -212,7 +209,7 @@ CUT TO:
 
 EXT. PIXEL9 STUDIOS - CONTINUOUS
 
-We built the apps. We wrote the stories. We built Pixel9 AI.
+We built the apps. We wrote the stories.
 Now we are ready to build the worlds and capture the humans.
 
 FADE OUT.
