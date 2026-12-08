@@ -21,7 +21,7 @@ FADE IN:
 
 EXT. THE NEXT ERA OF CINEMA - DAY
 
-Vijayawada, India — where scribbled notebooks became software, AI filmmaking tools,
+Where scribbled notebooks became software, AI filmmaking tools,
 and original mythology waiting for the biggest screen on Earth.
 
 No sprawling physical backlots. No multi-year offline render walls.
@@ -35,9 +35,7 @@ TITLE CARD: PIXEL9 STUDIOS
 
 ## 01 / Studio Thesis — Why Pixel9 Studios Exists
 
-**Pixel9 Studios** ([www.pixel9.in/studios](https://www.pixel9.in/studios)) was built from a single obsession: telling monumental, emotionally unforgettable stories on the big screen. Originating from a tight-knit team of builders and storytellers in Vijayawada, India — who already build software, gaming utilities, AI filmmaking tools like **CineFlow Studio**, and our own **Pixel9 AI** — we are bridging engineering discipline with raw cinematic ambition.
-
-> *"Nothing great was ever achieved without enthusiasm."* — Ralph Waldo Emerson *(featured on [pixel9.in](https://www.pixel9.in))*
+**Pixel9 Studios** ([www.pixel9.in/studios](https://www.pixel9.in/studios)) was built from a single obsession: telling monumental, emotionally unforgettable stories on the big screen. Originating from a tight-knit team of builders and storytellers in India — who already build software, gaming utilities, AI filmmaking tools like **CineFlow Studio**, and our own **Pixel9 AI** — we are bridging engineering discipline with raw cinematic ambition.
 
 Traditional blockbuster filmmaking separates **storytellers** from **world-scale visual execution** behind nine-figure overhead and multi-year delays. Our thesis is simple: unite **NVIDIA GPU compute**, **Unreal Engine Virtual Studio**, **Blender**, **performance capture**, and **Pixel9 AI** so an agile studio can craft global theatrical spectacles from scratch.
 
@@ -228,6 +226,6 @@ FADE OUT.
 
 🌐 **Studio:** [www.pixel9.in/studios](https://www.pixel9.in/studios) &nbsp;|&nbsp; 🎬 **Rights Open:** [10+ Film Deal Notice](https://lnkd.in/p/efqqKVKV) &nbsp;|&nbsp; 💼 **LinkedIn:** [Pixel9 Studios](https://www.linkedin.com/company/pixel9studios) &nbsp;|&nbsp; 📖 **Book IP:** [Shiva eBook on Amazon](https://www.amazon.com/dp/B082QPJ8ZS) &nbsp;|&nbsp; ✉️ **Email:** [studios@pixel9.in](mailto:studios@pixel9.in) &nbsp;|&nbsp; 𝕏 **Social:** [@Pixel9Studios](https://x.com/Pixel9Studios)
 
-*Vijayawada, India — Built with passion for cinema by Pixel9 Studios.*
+*Built with passion for cinema by Pixel9 Studios.*
 
 </div>
