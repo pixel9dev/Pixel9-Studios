@@ -12,7 +12,7 @@
 
 ---
 
-**Target Creative & Technology Alliances:** `NVIDIA` · `The Walt Disney Company` · `21st Century Fox`
+**Target Creative & Technology Alliances:** `NVIDIA` · `Major Film Studios & Production Houses` · `Strategic Investors`
 
 </div>
 
@@ -42,7 +42,7 @@ TITLE CARD: PIXEL9 STUDIOS
 Traditional blockbuster filmmaking separates **storytellers** from **world-scale visual execution** behind nine-figure overhead and multi-year delays. Our thesis is simple: unite **NVIDIA GPU compute**, **Unreal Engine Virtual Studio**, **Blender**, **performance capture**, and **Pixel9 AI** so an agile studio can craft global theatrical spectacles from scratch.
 
 > **Why this document exists:**
-> 1. **The Pitch** — Presenting our filmmaking philosophy, proprietary AI foundation, original story slate (including published IP), and strategic fit for **NVIDIA**, **Disney**, and **21st Century Fox**.
+> 1. **The Pitch** — Presenting our filmmaking philosophy, proprietary AI foundation, original story slate (including published IP), and strategic fit for **NVIDIA**, major film studios, production houses, and strategic investors.
 > 2. **The Evaluation** — Offering partners and technical scouts an unfiltered look at what Pixel9 Studios already has today, where key production gaps remain, and a concrete proof-first roadmap to validate every claim on screen.
 
 ---
@@ -152,21 +152,21 @@ Pixel9 Studios is building interconnected theatrical worlds anchored in original
 
 ---
 
-## 06 / Partner Pitch — Built for NVIDIA, Disney, & 21st Century Fox
+## 06 / Partner Pitch — Built for NVIDIA, Global Studios & Production Houses
 
-We are purposefully seeking the attention of three industry leaders whose DNA matches the exact intersection of technology, universe-building, and performance-capture cinema we are pursuing:
+We are purposefully seeking technology, production, and distribution alliances that match the intersection of real-time graphics, universe-building, and performance-capture cinema we are pursuing:
 
 ### For NVIDIA — *Real-Time Cinema & AI Lighthouse Partner*
 - **Why Pixel9 Studios:** We are architecting an entire studio pipeline around **NVIDIA GPUs** — uniting **Unreal Engine Virtual Studio**, **Blender**, **photoreal digital humans**, and our in-house **Pixel9 AI**.
 - **What We Offer:** An ambitious, hungry studio ready to push real-time path tracing, neural rendering, and AI-assisted virtual production to prove what agile filmmakers can deliver on NVIDIA architecture.
 
-### For The Walt Disney Company — *Virtual Environments, Myth & Universe Scale*
+### For Global Film Studios & Franchise Distributors — *Virtual Environments, Myth & Universe Scale*
 - **Why Pixel9 Studios:** Our creative focus aligns naturally with large-scale virtual world filmmaking, interconnected multi-hero universe storytelling (**Mahesh Cinematic Universe**), and global mythological spectacle (**Mahabharatha**).
-- **What We Offer:** Fresh, authentic global mythology and original authored IP rooted in India with universal emotional resonance for theatrical audiences worldwide.
+- **What We Offer:** Fresh, authentic global mythology and original authored IP rooted in India with universal emotional resonance, multi-language theatrical reach, and long-term OTT value worldwide.
 
-### For 21st Century Fox — *Pushing Performance Capture & Frontier Sci-Fi Forward*
-- **Why Pixel9 Studios:** We share a deep reverence for groundbreaking performance-capture storytelling and immersive sci-fi world-building.
-- **What We Offer:** A bold next leap — applying full performance-capture rigor to **photoreal real humans** alongside original next-generation sci-fi concepts ready for vertical-slice validation.
+### For Production Houses & Strategic Investors — *Performance-Capture Cinema & Commercial Slate*
+- **Why Pixel9 Studios:** We are advancing a bold filmmaking leap — applying full body and facial performance capture to **photoreal real humans** alongside original next-generation sci-fi concepts and a pre-planned **10+ Feature Film** slate.
+- **What We Offer:** Clear **₹18 Crore** Making Rights licensing with a strong standalone **Part 1** hook and NDA-ready **Universe Bible**, **Slate Roadmap**, and **Lookbook** prepared for formal narration.
 
 ---
 
@@ -194,7 +194,7 @@ Instead of asking partners for blind faith, we propose an empirical, milestone-g
    - **Slice A (Virtual Jungle / Biome Stage):** 60 seconds of photoreal living environment and dynamic atmospheric cinematography built in **Blender** + **Unreal Virtual Studio**.
    - **Slice B (Photoreal Human Mocap):** 45 seconds of intimate close-up human performance driven by body/facial mocap on **NVIDIA GPUs** — judged strictly on emotional truth and zero uncanny-valley artifacts.
 3. **Gate 03 — Strategic Studio & Tech Alignment**
-   - Compute/SDK collaboration with **NVIDIA** alongside production/distribution partnerships with major studios such as **Disney** and **21st Century Fox**, plus Indian & global production houses.
+   - Compute/SDK collaboration with **NVIDIA** alongside production, co-financing, and theatrical/OTT distribution partnerships with major Indian and global film studios.
 4. **Gate 04 — Principal Production (Part 1 Launch)**
    - Lock Making Rights agreement, mobilize full mocap volume and lookdev crew, and greenlight **Part 1** into production.
 
